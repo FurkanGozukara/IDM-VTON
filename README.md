@@ -1,3 +1,86 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# IDM-VTON Virtual Try-On App: Put Any Clothing on Any Photo
+
+**IDM-VTON with an improved Gradio app: upload a person and a garment, use automatic or hand-drawn masks, and run it in FP16, 8-bit or 4-bit on your own GPU.**
+
+<a href="https://www.patreon.com/posts/122718239"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="IDM-VTON Virtual Try-On App: Windows, Cloud &amp; Free Kaggle Installers"></a>
+<a href="https://furkangozukara.com/apps/idm-vton-virtual-try-on-app-windows-cloud-free-kaggle-installers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[IDM-VTON Virtual Try-On App: Windows, Cloud & Free Kaggle Installers](https://www.patreon.com/posts/122718239)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [DEVAIEXP/IDM-VTON](https://github.com/DEVAIEXP/IDM-VTON)
+
+IDM-VTON is a diffusion model for virtual try-on. It takes a photo of a person and a photo of a garment and shows that person wearing it. The model and paper are the work of the original authors, whose README is kept below.
+
+SECourses added `app_VTON.py`, an interface with garment categories, automatic crop and mask, many images per run and low VRAM modes. The app itself points to the Patreon post above for the latest installers, which cover Windows, RunPod, Massed Compute and a free Kaggle account.
+
+## What you get
+
+- Upper body, lower body and dress categories with an automatic mask, or draw the mask by hand.
+- The mask decides what changes, so the app can also transfer objects, a beard or hair.
+- FP16 for the best result, 8-bit or 4-bit loading and CPU offload for smaller GPUs.
+- Make a series of images with increasing or random seeds and keep the best one.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><img src="https://img.youtube.com/vi/m4pcIeAVQD0/maxresdefault.jpg" width="100%" alt="IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install &amp; Use"></a><br><a href="https://www.youtube.com/watch?v=m4pcIeAVQD0"><b>IDM-VTON: The Most Amazing Virtual Clothing Try On Application - Open Source - 1 Click Install &amp; Use</b></a><br><a href="https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-open/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=LeHfgq_lAXU"><img src="https://img.youtube.com/vi/LeHfgq_lAXU/maxresdefault.jpg" width="100%" alt="IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle"></a><br><a href="https://www.youtube.com/watch?v=LeHfgq_lAXU"><b>IDM-VTON: The Most Amazing Virtual Clothing Try On Application - RunPod - Massed Compute - Kaggle</b></a><br><a href="https://furkangozukara.com/videos/idm-vton-the-most-amazing-virtual-clothing-try-on-application-runpod/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [IDM-VTON Virtual Try-On App: Windows, Cloud & Free Kaggle Installers](https://furkangozukara.com/apps/idm-vton-virtual-try-on-app-windows-cloud-free-kaggle-installers/): IDM-VTON virtual try-on app that puts any clothing, and even objects, onto a person photo, with FP16 for the best results or 4-bit quantization for low VRAM.
+- [ComfyUI Clothing Transfer & 3D Figure Workflows: 1-Click Tutorial](https://furkangozukara.com/apps/comfyui-clothing-transfer-3d-figure-workflows-1-click-tutorial/): ComfyUI workflows that transfer any clothing onto a new person and turn any person into a 3D toy figure, installed in 1 click and run with FLUX Dev models.
+- [AI Image Editing Tutorials: Inpainting, Qwen Image Edit, FLUX Kontext & More](https://furkangozukara.com/playlists/ai-image-editing-tutorials-inpainting-qwen-image-edit-flux-kontext/): Edit photos with AI by typing what to change: inpainting and outpainting, Qwen Image Edit, FLUX Kontext, background removal, relighting and virtual try-on.
+- [Qwen Image Edit 2511 in ComfyUI: Setup, FP8 vs Int8, Speed](https://furkangozukara.com/guides/qwen-image-edit-comfyui/): Qwen Image Edit 2511 in ComfyUI: setup per install type, fp8mixed vs int8 explained, repeatable seeds, RTX 5090 timings (turbo 6.3 s fp8, 4.3 s int8).
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[IDM-VTON Virtual Try-On Tutorials: Windows (8 GB VRAM), Cloud & Kaggle](https://www.patreon.com/posts/103588266)**: IDM-VTON virtual try-on transfers clothing onto a person and can even transfer a beard or hair; tutorials cover Windows with 8 GB VRAM, cloud GPUs and Kaggle. ([guide](https://furkangozukara.com/apps/idm-vton-virtual-try-on-tutorials-windows-8-gb-vram-cloud-kaggle/))
+- **[Qwen Image Edit 2511 Tutorial: 12-Case Comparison With 2509](https://www.patreon.com/posts/146665250)**: Qwen Image Edit 2511 is a free, open source image editor that challenges Nano Banana Pro, with native 2560x2560 output in 12 steps, even on 6 GB GPUs. ([guide](https://furkangozukara.com/apps/qwen-image-edit-2511-tutorial-12-case-comparison-with-2509/))
+- **[IDM-VTON Virtual Try-On 1-Click Installers (Legacy)](https://www.patreon.com/posts/103022942)**: IDM-VTON virtual try-on installers that put any clothing on anyone immediately; the post is deprecated and points to the new IDM-VTON app post. ([guide](https://furkangozukara.com/apps/idm-vton-virtual-try-on-1-click-installers-legacy/))
+
+## ❓ Questions and answers
+
+**Where do I download the IDM-VTON installer?**
+
+The current zip file is attached to the [IDM-VTON app post on Patreon](https://www.patreon.com/posts/122718239). The [older post](https://www.patreon.com/posts/103022942) is kept only for reference.
+
+**How much VRAM does IDM-VTON need?**
+
+The tutorials run it on Windows with an 8 GB GPU by using quantization and CPU offload. FP16 gives the best quality, and 4-bit can change the colors slightly.
+
+**Why does the clothing look wrong on my photo?**
+
+The automatic mask or crop often causes it. Prepare the photo at a 768x1024 ratio, draw the mask by hand and try several seeds.
+
+**Can I use IDM-VTON without a strong GPU?**
+
+Yes. The cloud tutorial above runs it on Massed Compute, RunPod and a free Kaggle notebook.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 
 <div align="center">
 <h1>IDM-VTON: Improving Diffusion Models for Authentic Virtual Try-on in the Wild</h1>
